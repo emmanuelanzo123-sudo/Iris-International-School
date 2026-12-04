@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iris International School</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">✦ Iris <span>International</span></a>
+      <button class="menu-toggle" aria-label="Toggle Menu" onclick="toggleMenu()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#school">School Life</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="btn btn-accent" onclick="openModal()">Apply Now</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Inspiring Curiosity, Excellence, and Global Citizenship</h1>
+      <p>At Iris International School, we empower students from Early Years to High School with an internationally recognized curriculum and a nurturing learning environment.</p>
+      <div class="hero-buttons">
+        <button class="btn btn-accent" onclick="openModal()">Start Your Application</button>
+        <a href="#academics" class="btn">Explore Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="images/8.png" alt="Students collaborating in a modern classroom">
+        </div>
+        <div class="about-text">
+          <h2>Welcome to Iris International School</h2>
+          <p>
+            Founded on the belief that every child possesses unique potential, Iris International Schools blends rigorous international academic standards with holistic character development.
+          </p>
+          <p>
+            Our experienced international faculty foster critical thinking, creativity, and resilience—preparing learners to thrive in top universities and an interconnected world.
+          </p>
+          <div class="stats-row">
+            <div class="stat-box">
+              <h3>12:1</h3>
+              <p>Student-Teacher Ratio</p>
+            </div>
+            <div class="stat-box">
+              <h3>35+</h3>
+              <p>Nationalities</p>
+            </div>
+            <div class="stat-box">
+              <h3>98%</h3>
+              <p>University Placement</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academics Section -->
+  <section id="academics" class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Academic Pathways</h2>
+        <p>A seamless, inquiry-driven educational journey tailored to each stage of a child's cognitive and social growth.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+            <img src="images/5.jpg" alt="Early year foundation" width="300px" height="200px">
+          <span class="card-badge">Ages 1 – 6</span>
+          <h3>Early Years Foundation</h3>
+          <p>Play-based, structured discovery focusing on early literacy, numeracy, motor skills, and emotional confidence in a warm, safe setting.</p>
+        </div>
+        <div class="card">
+            <img src="images/6.jpg" alt="Early year foundation" width="300px" height="200px">
+          <span class="card-badge">Grades 7 – 9</span>
+          <h3>Lower Secondary</h3>
+          <p>Encouraging independent inquiry, digital literacy, and analytical reasoning as students explore specialized academic disciplines.</p>
+        </div>
+        <div class="card">
+            <img src="images/7.jpg" alt="Early year foundation" width="300px" height="200px">
+          <span class="card-badge">Grades 10 – 12</span>
+          <h3>Upper Secondary</h3>
+          <p>Rigorous international examinations (IGCSE & IB/A-Level pathways) paired with personalized university and career counseling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus Life Section -->
+  <section id="school">
+    <div class="container">
+      <div class="section-header">
+        <h2>Beyond the Classroom</h2>
+        <p>Modern facilities and diverse co-curricular programs designed to develop well-rounded individuals.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">🔬</div>
+          <h3>STEM & Robotics Labs</h3>
+          <p>Dedicated science laboratories, coding studios, and makerspaces for hands-on innovation.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">⚽</div>
+          <h3>Athletics & Wellness</h3>
+          <p>Swimming pool, football pitches, basketball courts, and competitive inter-school sports teams.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎨</div>
+          <h3>Performing & Visual Arts</h3>
+          <p>Music conservatory rooms, drama auditorium, and fine arts studios to nurture creative expression.</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🌍</div>
+          <h3>Model UN & Leadership</h3>
+          <p>Student government, debate clubs, and community service initiatives that build leadership skills.</p>
+        </div>
+      </div>
+
+      <div class="cta-banner">
+        <h2>Admissions Open for the Upcoming Academic Year</h2>
+        <p>Schedule a private school tour or submit an online inquiry to meet our admissions team and discover the Iris difference.</p>
+        <button class="btn btn-accent" onclick="openModal()">Inquire About Admissions</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 class="footer-brand">✦ Iris <span>International</span></h4>
+          <p class="footer-desc">Empowering minds and shaping futures through world-class international education.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#academics">Academic Programs</a></li>
+            <li><a href="#school">School Facilities</a></li>
+            <li><a href="#" onclick="openModal(); return false;">Admissions Process</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li>📍 Plot 42, Nakasero Avenue, Nakasero Hill</li>
+            <li>📞 +256 700 123 456</li>
+            <li>✉️ admissions@irisinternationalschools.edu</li>
+            <li>🕒 Mon – Fri: 7:30 AM – 4:30 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Iris International Schools. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Admissions Inquiry Modal -->
+  <div class="modal-overlay" id="admissionsModal">
+    <div class="modal">
+      <button class="close-modal" onclick="closeModal()">&times;</button>
+      <h2>Admissions Inquiry</h2>
+      <p class="modal-subtitle">Fill out the form below and our admissions officer will contact you within 24 hours.</p>
+      
+      <form id="inquiryForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <label for="parentName">Parent / Guardian Full Name</label>
+          <input type="text" id="parentName" required placeholder="e.g., Sarah Namukasa">
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="parent@example.com">
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" required placeholder="+256 700 000 000">
+        </div>
+        <div class="form-group">
+          <label for="gradeLevel">Student Entry Level</label>
+          <select id="gradeLevel" required>
+            <option value="">Select a program...</option>
+            <option value="Primary">Primary School (Grades 1–6)</option>
+            <option value="Lower Secondary">Lower Secondary (Grades 7–9)</option>
+            <option value="Upper Secondary">Upper Secondary (Grades 10–12)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-full">Submit Inquiry</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        Thank you! Your inquiry has been received. Our admissions team will reach out shortly.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu Toggle
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    // Modal Controls
+    const modal = document.getElementById('admissionsModal');
+    function openModal() {
+      modal.classList.add('active');
+    }
+    function closeModal() {
+      modal.classList.remove('active');
+      document.getElementById('formSuccess').style.display = 'none';
+      document.getElementById('inquiryForm').reset();
+    }
+
+    // Close modal when clicking outside box
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    // Form Submission Handler
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').style.display = 'block';
+      setTimeout(() => {
+        closeModal();
+      }, 2500);
+    }
+  </script>
+</body>
+</html>
